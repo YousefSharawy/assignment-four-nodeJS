@@ -1,0 +1,7 @@
+select customer_id ,COUNT(*) as count_no_trans
+from Visits v
+Left join Transactions t
+on v.visit_id = t.visit_id 
+Where transaction_id is Null
+GROUP BY customer_id 
+order by v.customer_id
