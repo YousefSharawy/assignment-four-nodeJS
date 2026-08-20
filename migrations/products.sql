@@ -5,4 +5,3 @@ CREATE TABLE products (
     stock_quantity integer Not null,
     supplier_id int REFERENCES Suppliers(id) Not null
 );
-

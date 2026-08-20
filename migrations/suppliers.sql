@@ -3,3 +3,4 @@ create TABLE Suppliers (
     name varchar(50) Not null,
     number varchar(15) Not null
 );
+SELECT* from suppliers
